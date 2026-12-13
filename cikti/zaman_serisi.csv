@@ -1,0 +1,301 @@
+﻿senaryo;saniye;kuyruk_doluluk;mesru_istek;basarili;dusen;basari_orani
+S1 Normal trafik;0;8;46;46;0;1.0
+S1 Normal trafik;1;11;54;54;0;1.0
+S1 Normal trafik;2;11;44;44;0;1.0
+S1 Normal trafik;3;14;52;52;0;1.0
+S1 Normal trafik;4;11;48;48;0;1.0
+S1 Normal trafik;5;14;61;61;0;1.0
+S1 Normal trafik;6;9;46;46;0;1.0
+S1 Normal trafik;7;12;44;44;0;1.0
+S1 Normal trafik;8;11;60;60;0;1.0
+S1 Normal trafik;9;13;54;54;0;1.0
+S1 Normal trafik;10;10;42;42;0;1.0
+S1 Normal trafik;11;11;48;48;0;1.0
+S1 Normal trafik;12;11;50;50;0;1.0
+S1 Normal trafik;13;12;58;58;0;1.0
+S1 Normal trafik;14;10;39;39;0;1.0
+S1 Normal trafik;15;9;47;47;0;1.0
+S1 Normal trafik;16;8;40;40;0;1.0
+S1 Normal trafik;17;11;54;54;0;1.0
+S1 Normal trafik;18;15;58;58;0;1.0
+S1 Normal trafik;19;10;36;36;0;1.0
+S1 Normal trafik;20;11;45;45;0;1.0
+S1 Normal trafik;21;9;50;50;0;1.0
+S1 Normal trafik;22;8;42;42;0;1.0
+S1 Normal trafik;23;9;47;47;0;1.0
+S1 Normal trafik;24;9;45;45;0;1.0
+S1 Normal trafik;25;9;40;40;0;1.0
+S1 Normal trafik;26;9;36;36;0;1.0
+S1 Normal trafik;27;11;55;55;0;1.0
+S1 Normal trafik;28;8;36;36;0;1.0
+S1 Normal trafik;29;13;61;61;0;1.0
+S1 Normal trafik;30;10;49;49;0;1.0
+S1 Normal trafik;31;9;33;33;0;1.0
+S1 Normal trafik;32;11;57;57;0;1.0
+S1 Normal trafik;33;12;59;59;0;1.0
+S1 Normal trafik;34;13;47;47;0;1.0
+S1 Normal trafik;35;10;48;48;0;1.0
+S1 Normal trafik;36;11;51;51;0;1.0
+S1 Normal trafik;37;11;52;52;0;1.0
+S1 Normal trafik;38;13;54;54;0;1.0
+S1 Normal trafik;39;10;46;46;0;1.0
+S1 Normal trafik;40;12;64;64;0;1.0
+S1 Normal trafik;41;10;47;47;0;1.0
+S1 Normal trafik;42;13;65;65;0;1.0
+S1 Normal trafik;43;12;43;43;0;1.0
+S1 Normal trafik;44;10;50;50;0;1.0
+S1 Normal trafik;45;13;50;50;0;1.0
+S1 Normal trafik;46;12;48;48;0;1.0
+S1 Normal trafik;47;11;53;53;0;1.0
+S1 Normal trafik;48;11;58;58;0;1.0
+S1 Normal trafik;49;8;50;50;0;1.0
+S1 Normal trafik;50;12;56;56;0;1.0
+S1 Normal trafik;51;11;46;46;0;1.0
+S1 Normal trafik;52;10;54;54;0;1.0
+S1 Normal trafik;53;12;60;60;0;1.0
+S1 Normal trafik;54;15;60;60;0;1.0
+S1 Normal trafik;55;14;58;58;0;1.0
+S1 Normal trafik;56;8;34;34;0;1.0
+S1 Normal trafik;57;8;52;52;0;1.0
+S1 Normal trafik;58;10;49;49;0;1.0
+S1 Normal trafik;59;12;48;48;0;1.0
+S2 Yoğun, savunmasız;0;8;46;46;0;1.0
+S2 Yoğun, savunmasız;1;11;54;54;0;1.0
+S2 Yoğun, savunmasız;2;11;44;44;0;1.0
+S2 Yoğun, savunmasız;3;14;52;52;0;1.0
+S2 Yoğun, savunmasız;4;11;48;48;0;1.0
+S2 Yoğun, savunmasız;5;14;61;61;0;1.0
+S2 Yoğun, savunmasız;6;9;46;46;0;1.0
+S2 Yoğun, savunmasız;7;12;44;44;0;1.0
+S2 Yoğun, savunmasız;8;11;60;60;0;1.0
+S2 Yoğun, savunmasız;9;13;54;54;0;1.0
+S2 Yoğun, savunmasız;10;10;42;42;0;1.0
+S2 Yoğun, savunmasız;11;11;48;48;0;1.0
+S2 Yoğun, savunmasız;12;11;50;50;0;1.0
+S2 Yoğun, savunmasız;13;12;58;58;0;1.0
+S2 Yoğun, savunmasız;14;10;39;39;0;1.0
+S2 Yoğun, savunmasız;15;9;47;47;0;1.0
+S2 Yoğun, savunmasız;16;8;40;40;0;1.0
+S2 Yoğun, savunmasız;17;11;54;54;0;1.0
+S2 Yoğun, savunmasız;18;15;58;58;0;1.0
+S2 Yoğun, savunmasız;19;10;36;36;0;1.0
+S2 Yoğun, savunmasız;20;128;42;17;25;0.405
+S2 Yoğun, savunmasız;21;128;43;0;43;0.0
+S2 Yoğun, savunmasız;22;128;42;0;42;0.0
+S2 Yoğun, savunmasız;23;128;47;0;47;0.0
+S2 Yoğun, savunmasız;24;128;59;0;59;0.0
+S2 Yoğun, savunmasız;25;128;55;0;55;0.0
+S2 Yoğun, savunmasız;26;128;42;0;42;0.0
+S2 Yoğun, savunmasız;27;128;46;0;46;0.0
+S2 Yoğun, savunmasız;28;128;46;0;46;0.0
+S2 Yoğun, savunmasız;29;128;51;0;51;0.0
+S2 Yoğun, savunmasız;30;128;45;0;45;0.0
+S2 Yoğun, savunmasız;31;128;50;0;50;0.0
+S2 Yoğun, savunmasız;32;128;68;0;68;0.0
+S2 Yoğun, savunmasız;33;128;43;0;43;0.0
+S2 Yoğun, savunmasız;34;128;45;0;45;0.0
+S2 Yoğun, savunmasız;35;128;35;0;35;0.0
+S2 Yoğun, savunmasız;36;128;46;0;46;0.0
+S2 Yoğun, savunmasız;37;128;59;0;59;0.0
+S2 Yoğun, savunmasız;38;128;58;0;58;0.0
+S2 Yoğun, savunmasız;39;128;45;0;45;0.0
+S2 Yoğun, savunmasız;40;128;59;0;59;0.0
+S2 Yoğun, savunmasız;41;128;53;0;53;0.0
+S2 Yoğun, savunmasız;42;128;51;0;51;0.0
+S2 Yoğun, savunmasız;43;128;40;0;40;0.0
+S2 Yoğun, savunmasız;44;128;54;0;54;0.0
+S2 Yoğun, savunmasız;45;128;66;0;66;0.0
+S2 Yoğun, savunmasız;46;128;51;0;51;0.0
+S2 Yoğun, savunmasız;47;128;58;0;58;0.0
+S2 Yoğun, savunmasız;48;128;58;0;58;0.0
+S2 Yoğun, savunmasız;49;128;51;0;51;0.0
+S2 Yoğun, savunmasız;50;127;58;58;0;1.0
+S2 Yoğun, savunmasız;51;13;61;61;0;1.0
+S2 Yoğun, savunmasız;52;13;59;59;0;1.0
+S2 Yoğun, savunmasız;53;11;52;52;0;1.0
+S2 Yoğun, savunmasız;54;11;52;52;0;1.0
+S2 Yoğun, savunmasız;55;11;41;41;0;1.0
+S2 Yoğun, savunmasız;56;13;53;53;0;1.0
+S2 Yoğun, savunmasız;57;12;60;60;0;1.0
+S2 Yoğun, savunmasız;58;8;31;31;0;1.0
+S2 Yoğun, savunmasız;59;9;54;54;0;1.0
+S3 Yoğun, büyük kuyruk;0;8;46;46;0;1.0
+S3 Yoğun, büyük kuyruk;1;11;54;54;0;1.0
+S3 Yoğun, büyük kuyruk;2;11;44;44;0;1.0
+S3 Yoğun, büyük kuyruk;3;14;52;52;0;1.0
+S3 Yoğun, büyük kuyruk;4;11;48;48;0;1.0
+S3 Yoğun, büyük kuyruk;5;14;61;61;0;1.0
+S3 Yoğun, büyük kuyruk;6;9;46;46;0;1.0
+S3 Yoğun, büyük kuyruk;7;12;44;44;0;1.0
+S3 Yoğun, büyük kuyruk;8;11;60;60;0;1.0
+S3 Yoğun, büyük kuyruk;9;13;54;54;0;1.0
+S3 Yoğun, büyük kuyruk;10;10;42;42;0;1.0
+S3 Yoğun, büyük kuyruk;11;11;48;48;0;1.0
+S3 Yoğun, büyük kuyruk;12;11;50;50;0;1.0
+S3 Yoğun, büyük kuyruk;13;12;58;58;0;1.0
+S3 Yoğun, büyük kuyruk;14;10;39;39;0;1.0
+S3 Yoğun, büyük kuyruk;15;9;47;47;0;1.0
+S3 Yoğun, büyük kuyruk;16;8;40;40;0;1.0
+S3 Yoğun, büyük kuyruk;17;11;54;54;0;1.0
+S3 Yoğun, büyük kuyruk;18;15;58;58;0;1.0
+S3 Yoğun, büyük kuyruk;19;10;36;36;0;1.0
+S3 Yoğun, büyük kuyruk;20;298;42;42;0;1.0
+S3 Yoğun, büyük kuyruk;21;596;44;44;0;1.0
+S3 Yoğun, büyük kuyruk;22;860;43;43;0;1.0
+S3 Yoğun, büyük kuyruk;23;1024;48;32;16;0.667
+S3 Yoğun, büyük kuyruk;24;1024;62;0;62;0.0
+S3 Yoğun, büyük kuyruk;25;1024;57;0;57;0.0
+S3 Yoğun, büyük kuyruk;26;1024;33;0;33;0.0
+S3 Yoğun, büyük kuyruk;27;1024;55;0;55;0.0
+S3 Yoğun, büyük kuyruk;28;1024;46;0;46;0.0
+S3 Yoğun, büyük kuyruk;29;1024;51;0;51;0.0
+S3 Yoğun, büyük kuyruk;30;1024;41;0;41;0.0
+S3 Yoğun, büyük kuyruk;31;1024;58;0;58;0.0
+S3 Yoğun, büyük kuyruk;32;1024;62;0;62;0.0
+S3 Yoğun, büyük kuyruk;33;1024;44;0;44;0.0
+S3 Yoğun, büyük kuyruk;34;1024;42;0;42;0.0
+S3 Yoğun, büyük kuyruk;35;1024;35;0;35;0.0
+S3 Yoğun, büyük kuyruk;36;1024;53;0;53;0.0
+S3 Yoğun, büyük kuyruk;37;1024;59;0;59;0.0
+S3 Yoğun, büyük kuyruk;38;1024;54;0;54;0.0
+S3 Yoğun, büyük kuyruk;39;1024;47;0;47;0.0
+S3 Yoğun, büyük kuyruk;40;1024;50;0;50;0.0
+S3 Yoğun, büyük kuyruk;41;1024;53;0;53;0.0
+S3 Yoğun, büyük kuyruk;42;1024;46;0;46;0.0
+S3 Yoğun, büyük kuyruk;43;1024;52;0;52;0.0
+S3 Yoğun, büyük kuyruk;44;1024;60;0;60;0.0
+S3 Yoğun, büyük kuyruk;45;1024;55;0;55;0.0
+S3 Yoğun, büyük kuyruk;46;1024;54;0;54;0.0
+S3 Yoğun, büyük kuyruk;47;1024;63;0;63;0.0
+S3 Yoğun, büyük kuyruk;48;1024;52;0;52;0.0
+S3 Yoğun, büyük kuyruk;49;1024;47;0;47;0.0
+S3 Yoğun, büyük kuyruk;50;1024;61;60;1;0.984
+S3 Yoğun, büyük kuyruk;51;733;63;63;0;1.0
+S3 Yoğun, büyük kuyruk;52;444;55;55;0;1.0
+S3 Yoğun, büyük kuyruk;53;173;52;52;0;1.0
+S3 Yoğun, büyük kuyruk;54;11;50;50;0;1.0
+S3 Yoğun, büyük kuyruk;55;10;40;40;0;1.0
+S3 Yoğun, büyük kuyruk;56;13;59;59;0;1.0
+S3 Yoğun, büyük kuyruk;57;12;45;45;0;1.0
+S3 Yoğun, büyük kuyruk;58;9;47;47;0;1.0
+S3 Yoğun, büyük kuyruk;59;9;42;42;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;0;8;46;46;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;1;11;54;54;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;2;11;44;44;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;3;14;52;52;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;4;11;48;48;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;5;14;61;61;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;6;9;46;46;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;7;12;44;44;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;8;11;60;60;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;9;13;54;54;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;10;10;42;42;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;11;11;48;48;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;12;11;50;50;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;13;12;58;58;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;14;10;39;39;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;15;9;47;47;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;16;8;40;40;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;17;11;54;54;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;18;15;58;58;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;19;10;36;36;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;20;298;42;42;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;21;596;44;44;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;22;860;43;43;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;23;882;48;48;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;24;874;55;55;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;25;912;60;60;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;26;983;40;40;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;27;992;43;43;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;28;959;57;57;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;29;953;54;54;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;30;922;47;47;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;31;960;58;58;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;32;941;31;31;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;33;955;48;48;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;34;956;49;49;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;35;932;51;51;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;36;930;59;59;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;37;956;52;52;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;38;977;43;43;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;39;978;53;53;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;40;915;57;57;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;41;590;51;51;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;42;296;46;46;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;43;14;59;59;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;44;13;65;65;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;45;13;56;56;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;46;10;52;52;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;47;11;51;51;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;48;10;41;41;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;49;13;58;58;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;50;12;51;51;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;51;8;37;37;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;52;9;46;46;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;53;8;45;45;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;54;11;49;49;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;55;11;51;51;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;56;10;47;47;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;57;13;56;56;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;58;9;47;47;0;1.0
+S4 Yoğun, büyük kuyruk+kısa T;59;14;62;62;0;1.0
+S5 Yoğun, SYN cookie;0;8;46;46;0;1.0
+S5 Yoğun, SYN cookie;1;11;54;54;0;1.0
+S5 Yoğun, SYN cookie;2;11;44;44;0;1.0
+S5 Yoğun, SYN cookie;3;14;52;52;0;1.0
+S5 Yoğun, SYN cookie;4;11;48;48;0;1.0
+S5 Yoğun, SYN cookie;5;14;61;61;0;1.0
+S5 Yoğun, SYN cookie;6;9;46;46;0;1.0
+S5 Yoğun, SYN cookie;7;12;44;44;0;1.0
+S5 Yoğun, SYN cookie;8;11;60;60;0;1.0
+S5 Yoğun, SYN cookie;9;13;54;54;0;1.0
+S5 Yoğun, SYN cookie;10;10;42;42;0;1.0
+S5 Yoğun, SYN cookie;11;11;48;48;0;1.0
+S5 Yoğun, SYN cookie;12;11;50;50;0;1.0
+S5 Yoğun, SYN cookie;13;12;58;58;0;1.0
+S5 Yoğun, SYN cookie;14;10;39;39;0;1.0
+S5 Yoğun, SYN cookie;15;9;47;47;0;1.0
+S5 Yoğun, SYN cookie;16;8;40;40;0;1.0
+S5 Yoğun, SYN cookie;17;11;54;54;0;1.0
+S5 Yoğun, SYN cookie;18;15;58;58;0;1.0
+S5 Yoğun, SYN cookie;19;10;36;36;0;1.0
+S5 Yoğun, SYN cookie;20;128;42;42;0;1.0
+S5 Yoğun, SYN cookie;21;128;43;43;0;1.0
+S5 Yoğun, SYN cookie;22;128;42;42;0;1.0
+S5 Yoğun, SYN cookie;23;128;47;47;0;1.0
+S5 Yoğun, SYN cookie;24;128;59;59;0;1.0
+S5 Yoğun, SYN cookie;25;128;55;55;0;1.0
+S5 Yoğun, SYN cookie;26;128;42;42;0;1.0
+S5 Yoğun, SYN cookie;27;128;46;46;0;1.0
+S5 Yoğun, SYN cookie;28;128;46;46;0;1.0
+S5 Yoğun, SYN cookie;29;128;51;51;0;1.0
+S5 Yoğun, SYN cookie;30;128;45;45;0;1.0
+S5 Yoğun, SYN cookie;31;128;50;50;0;1.0
+S5 Yoğun, SYN cookie;32;128;68;68;0;1.0
+S5 Yoğun, SYN cookie;33;128;43;43;0;1.0
+S5 Yoğun, SYN cookie;34;128;45;45;0;1.0
+S5 Yoğun, SYN cookie;35;128;35;35;0;1.0
+S5 Yoğun, SYN cookie;36;128;46;46;0;1.0
+S5 Yoğun, SYN cookie;37;128;59;59;0;1.0
+S5 Yoğun, SYN cookie;38;128;58;58;0;1.0
+S5 Yoğun, SYN cookie;39;128;45;45;0;1.0
+S5 Yoğun, SYN cookie;40;128;59;59;0;1.0
+S5 Yoğun, SYN cookie;41;128;53;53;0;1.0
+S5 Yoğun, SYN cookie;42;128;51;51;0;1.0
+S5 Yoğun, SYN cookie;43;128;40;40;0;1.0
+S5 Yoğun, SYN cookie;44;128;54;54;0;1.0
+S5 Yoğun, SYN cookie;45;128;66;66;0;1.0
+S5 Yoğun, SYN cookie;46;128;51;51;0;1.0
+S5 Yoğun, SYN cookie;47;128;58;58;0;1.0
+S5 Yoğun, SYN cookie;48;128;58;58;0;1.0
+S5 Yoğun, SYN cookie;49;128;51;51;0;1.0
+S5 Yoğun, SYN cookie;50;127;58;58;0;1.0
+S5 Yoğun, SYN cookie;51;13;61;61;0;1.0
+S5 Yoğun, SYN cookie;52;13;59;59;0;1.0
+S5 Yoğun, SYN cookie;53;11;52;52;0;1.0
+S5 Yoğun, SYN cookie;54;11;52;52;0;1.0
+S5 Yoğun, SYN cookie;55;11;41;41;0;1.0
+S5 Yoğun, SYN cookie;56;13;53;53;0;1.0
+S5 Yoğun, SYN cookie;57;12;60;60;0;1.0
+S5 Yoğun, SYN cookie;58;8;31;31;0;1.0
+S5 Yoğun, SYN cookie;59;9;54;54;0;1.0

@@ -1,0 +1,6 @@
+﻿senaryo;backlog;zaman_asimi_s;sahte_hiz_s;syn_cookie;maks_doluluk;mesru_istek;basarili;dusen;basari_%;beklenen_doluluk_lambdaT
+S1 Normal trafik;128;30.0;0;hayır;13;953;953;0;100.0;0
+S2 Yoğun, savunmasız;128;30.0;300;hayır;128;967;17;950;1.8;9000
+S3 Yoğun, büyük kuyruk;1024;30.0;300;hayır;1024;976;161;815;16.5;9000
+S4 Yoğun, büyük kuyruk+kısa T;1024;3.0;300;hayır;992;977;977;0;100.0;900
+S5 Yoğun, SYN cookie;128;30.0;300;evet;128;967;967;0;100.0;9000
